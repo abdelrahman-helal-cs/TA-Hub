@@ -1,0 +1,73 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="description" content="Assignments at TA Hub">
+      <title>Assignments | TA Hub</title>
+      <link rel="stylesheet" href="assets/bootstrap.min.css">
+      <link rel="stylesheet" href="style.css">
+    </head>
+    <body class="d-flex flex-column min-vh-100">
+    <nav class="navbar navbar-dark site-header">
+  <div class="container d-flex flex-wrap align-items-center gap-2">
+    <a class="navbar-brand" href="index.html">TA Hub</a>
+    <div class="site-nav ms-auto">
+      <ul class="navbar-nav flex-row flex-wrap align-items-center gap-2">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><details class="nav-details">
+          <summary class="nav-link dropdown-toggle">Dashboards</summary>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="dashboard.html">Student</a></li>
+            <li><a class="dropdown-item" href="ta-dashboard.html">Teaching Assistant</a></li>
+            <li><a class="dropdown-item" href="doctor-dashboard.html">Doctor</a></li>
+          </ul>
+        </details></li>
+        <li class="nav-item"><details class="nav-details">
+          <summary class="nav-link dropdown-toggle">Academics</summary>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="assignments.html">Assignments</a></li>
+            <li><a class="dropdown-item" href="quizzes.html">Quizzes</a></li>
+            <li><a class="dropdown-item" href="schedule.html">Section Schedule</a></li>
+            <li><a class="dropdown-item" href="attendance.html">Attendance</a></li>
+            <li><a class="dropdown-item" href="grades.html">Grades</a></li>
+            <li><a class="dropdown-item" href="profile.html">Student Profile</a></li>
+          </ul>
+        </details></li>
+        <li class="nav-item"><details class="nav-details">
+          <summary class="nav-link dropdown-toggle">Management</summary>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="submissions.html">Submissions</a></li>
+            <li><a class="dropdown-item" href="manage-attendance.html">Class Attendance</a></li>
+            <li><a class="dropdown-item" href="manage-grades.html">Gradebook</a></li>
+          </ul>
+        </details></li>
+        <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
+        <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+    <main class="flex-grow-1">
+    <section class="container py-5">
+<div class="mb-4"><h1 class="page-title h2 mb-2">Assignments</h1><p class="text-secondary mb-0">View assignment instructions, deadlines, and submission status.</p></div>
+<div class="card"><div class="table-responsive">
+<table class="table table-hover align-middle mb-0">
+<thead><tr><th scope="col">Assignment</th><th scope="col">Course</th><th scope="col">Due date</th><th scope="col">Status</th><th scope="col">Action</th></tr></thead>
+<tbody>
+<tr><td>Responsive Profile Page</td><td>Web Development</td><td>Dec 4, 2026</td><td><span class="badge text-bg-light border">Pending</span></td><td><a class="btn btn-sm btn-outline-main" href="assignment-details.html">Details</a></td></tr>
+<tr><td>ER Diagram</td><td>Database Systems</td><td>Nov 28, 2026</td><td><span class="badge text-bg-light border">Submitted</span></td><td><a class="btn btn-sm btn-outline-main" href="assignment-er-diagram.html">Details</a></td></tr>
+<tr><td>IP Addressing Worksheet</td><td>Computer Networks</td><td>Nov 18, 2026</td><td><span class="badge text-bg-light border">Graded</span></td><td><a class="btn btn-sm btn-outline-main" href="grades.html">View grade</a></td></tr>
+</tbody></table></div></div>
+<p class="small text-secondary mt-3">The assignment-details page demonstrates one sample assignment. All dates and results are example data.</p>
+
+</section>
+    </main>
+    <footer class="site-footer text-white py-4 mt-5">
+      <div class="container d-flex flex-column flex-sm-row justify-content-between gap-2">
+        <span>TA Hub &copy; 2026</span>
+        <span>University Academic Management — Frontend Demo</span>
+      </div>
+    </footer>
+    </body>
+    </html>

@@ -1,0 +1,117 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="description" content="University student and teaching assistant academic portal">
+      <title>Home | TA Hub</title>
+      <link rel="stylesheet" href="assets/bootstrap.min.css">
+      <link rel="stylesheet" href="style.css">
+    </head>
+    <body class="d-flex flex-column min-vh-100">
+    <nav class="navbar navbar-dark site-header">
+  <div class="container d-flex flex-wrap align-items-center gap-2">
+    <a class="navbar-brand" href="index.html">TA Hub</a>
+    <div class="site-nav ms-auto">
+      <ul class="navbar-nav flex-row flex-wrap align-items-center gap-2">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><details class="nav-details">
+          <summary class="nav-link dropdown-toggle">Dashboards</summary>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="dashboard.html">Student</a></li>
+            <li><a class="dropdown-item" href="ta-dashboard.html">Teaching Assistant</a></li>
+            <li><a class="dropdown-item" href="doctor-dashboard.html">Doctor</a></li>
+          </ul>
+        </details></li>
+        <li class="nav-item"><details class="nav-details">
+          <summary class="nav-link dropdown-toggle">Academics</summary>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="assignments.html">Assignments</a></li>
+            <li><a class="dropdown-item" href="quizzes.html">Quizzes</a></li>
+            <li><a class="dropdown-item" href="schedule.html">Section Schedule</a></li>
+            <li><a class="dropdown-item" href="attendance.html">Attendance</a></li>
+            <li><a class="dropdown-item" href="grades.html">Grades</a></li>
+            <li><a class="dropdown-item" href="profile.html">Student Profile</a></li>
+          </ul>
+        </details></li>
+        <li class="nav-item"><details class="nav-details">
+          <summary class="nav-link dropdown-toggle">Management</summary>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="submissions.html">Submissions</a></li>
+            <li><a class="dropdown-item" href="manage-attendance.html">Class Attendance</a></li>
+            <li><a class="dropdown-item" href="manage-grades.html">Gradebook</a></li>
+          </ul>
+        </details></li>
+        <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
+        <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+    <main class="flex-grow-1">
+    <section class="hero py-5">
+  <div class="container py-lg-4">
+    <div class="row align-items-center g-4">
+      <div class="col-lg-8">
+        <h1 class="display-5 fw-semibold page-title">Welcome to TA Hub</h1>
+        <p class="lead text-secondary">A simple place for students, teaching assistants, and doctors to follow university academic activities.</p>
+        <a class="btn btn-main me-2" href="login.html">Get Started</a>
+        <a class="btn btn-outline-main" href="#features">Explore Features</a>
+      </div>
+      <div class="col-lg-4">
+        <div class="card"><div class="card-body">
+          <h2 class="h5 section-title">One platform for everyone</h2>
+          <p class="mb-2">Students: review classes and results.</p>
+          <p class="mb-2">TAs: check submissions and attendance.</p>
+          <p class="mb-0">Doctors: follow course performance.</p>
+        </div></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="container py-5" id="features">
+  <h2 class="h3 section-title mb-2">Academic Services</h2>
+  <p class="text-secondary mb-4">Choose what you want to view.</p>
+  <div class="row g-3">
+<div class="col-md-6 col-lg-4"><div class="card h-100"><div class="card-body d-flex flex-column">
+      <h3 class="h5 section-title">Assignments</h3><p class="text-secondary">Check assignment instructions, due dates, and submission links.</p>
+      <a class="btn btn-outline-main mt-auto align-self-start" href="assignments.html">View assignments</a>
+      </div></div></div>
+<div class="col-md-6 col-lg-4"><div class="card h-100"><div class="card-body d-flex flex-column">
+      <h3 class="h5 section-title">Quizzes</h3><p class="text-secondary">See upcoming and completed quizzes.</p>
+      <a class="btn btn-outline-main mt-auto align-self-start" href="quizzes.html">View quizzes</a>
+      </div></div></div>
+<div class="col-md-6 col-lg-4"><div class="card h-100"><div class="card-body d-flex flex-column">
+      <h3 class="h5 section-title">Section Schedule</h3><p class="text-secondary">Find section times, locations, and instructors.</p>
+      <a class="btn btn-outline-main mt-auto align-self-start" href="schedule.html">View schedule</a>
+      </div></div></div>
+<div class="col-md-6 col-lg-4"><div class="card h-100"><div class="card-body d-flex flex-column">
+      <h3 class="h5 section-title">Attendance</h3><p class="text-secondary">Review attendance records for your courses.</p>
+      <a class="btn btn-outline-main mt-auto align-self-start" href="attendance.html">View attendance</a>
+      </div></div></div>
+<div class="col-md-6 col-lg-4"><div class="card h-100"><div class="card-body d-flex flex-column">
+      <h3 class="h5 section-title">Grades</h3><p class="text-secondary">See assignment, quiz, and project grades.</p>
+      <a class="btn btn-outline-main mt-auto align-self-start" href="grades.html">View grades</a>
+      </div></div></div>
+<div class="col-md-6 col-lg-4"><div class="card h-100"><div class="card-body d-flex flex-column">
+      <h3 class="h5 section-title">Student Profile</h3><p class="text-secondary">View basic academic and contact information.</p>
+      <a class="btn btn-outline-main mt-auto align-self-start" href="profile.html">View profile</a>
+      </div></div></div>  </div>
+</section>
+<section class="container pb-4">
+  <div class="card"><div class="card-body p-4">
+    <h2 class="h4 section-title">About TA Hub</h2>
+    <p class="text-secondary">TA Hub organizes essential university information in a simple, easy-to-use interface. This frontend project includes example academic data for demonstration.</p>
+    <a class="link-main" href="faq.html">Read frequently asked questions</a>
+  </div></div>
+</section>
+
+    </main>
+    <footer class="site-footer text-white py-4 mt-5">
+      <div class="container d-flex flex-column flex-sm-row justify-content-between gap-2">
+        <span>TA Hub &copy; 2026</span>
+        <span>University Academic Management — Frontend Demo</span>
+      </div>
+    </footer>
+    </body>
+    </html>

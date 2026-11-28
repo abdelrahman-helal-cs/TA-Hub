@@ -1,0 +1,83 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="description" content="Doctor Dashboard at TA Hub">
+      <title>Doctor Dashboard | TA Hub</title>
+      <link rel="stylesheet" href="assets/bootstrap.min.css">
+      <link rel="stylesheet" href="style.css">
+    </head>
+    <body class="d-flex flex-column min-vh-100">
+    <nav class="navbar navbar-dark site-header">
+  <div class="container d-flex flex-wrap align-items-center gap-2">
+    <a class="navbar-brand" href="index.html">TA Hub</a>
+    <div class="site-nav ms-auto">
+      <ul class="navbar-nav flex-row flex-wrap align-items-center gap-2">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><details class="nav-details">
+          <summary class="nav-link dropdown-toggle">Dashboards</summary>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="dashboard.html">Student</a></li>
+            <li><a class="dropdown-item" href="ta-dashboard.html">Teaching Assistant</a></li>
+            <li><a class="dropdown-item" href="doctor-dashboard.html">Doctor</a></li>
+          </ul>
+        </details></li>
+        <li class="nav-item"><details class="nav-details">
+          <summary class="nav-link dropdown-toggle">Academics</summary>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="assignments.html">Assignments</a></li>
+            <li><a class="dropdown-item" href="quizzes.html">Quizzes</a></li>
+            <li><a class="dropdown-item" href="schedule.html">Section Schedule</a></li>
+            <li><a class="dropdown-item" href="attendance.html">Attendance</a></li>
+            <li><a class="dropdown-item" href="grades.html">Grades</a></li>
+            <li><a class="dropdown-item" href="profile.html">Student Profile</a></li>
+          </ul>
+        </details></li>
+        <li class="nav-item"><details class="nav-details">
+          <summary class="nav-link dropdown-toggle">Management</summary>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="submissions.html">Submissions</a></li>
+            <li><a class="dropdown-item" href="manage-attendance.html">Class Attendance</a></li>
+            <li><a class="dropdown-item" href="manage-grades.html">Gradebook</a></li>
+          </ul>
+        </details></li>
+        <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
+        <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+    <main class="flex-grow-1">
+    <section class="container py-5">
+<div class="mb-4"><h1 class="page-title h2 mb-2">Doctor Dashboard</h1><p class="text-secondary mb-0">Welcome, Dr. Mona Adel. This is the course overview.</p></div><div class="row g-3 mb-4"><div class="col-md-4"><div class="card h-100"><div class="card-body">
+      <p class="text-secondary mb-2">Courses</p><p class="h2 page-title mb-1">3</p>
+      <small class="text-secondary">This semester</small>
+      </div></div></div><div class="col-md-4"><div class="card h-100"><div class="card-body">
+      <p class="text-secondary mb-2">Enrolled students</p><p class="h2 page-title mb-1">86</p>
+      <small class="text-secondary">Across all courses</small>
+      </div></div></div><div class="col-md-4"><div class="card h-100"><div class="card-body">
+      <p class="text-secondary mb-2">Awaiting review</p><p class="h2 page-title mb-1">12</p>
+      <small class="text-secondary">Assignment submissions</small>
+      </div></div></div></div><div class="row g-4">
+<div class="col-lg-7"><div class="card"><div class="card-header py-3"><h2 class="h5 section-title mb-0">Course overview</h2></div>
+<div class="table-responsive"><table class="table table-striped mb-0"><thead><tr><th scope="col">Course</th><th scope="col">Code</th><th scope="col">Students</th></tr></thead><tbody>
+<tr><td>Web Development</td><td>CS201</td><td>30</td></tr>
+<tr><td>Database Systems</td><td>CS202</td><td>28</td></tr>
+<tr><td>Computer Networks</td><td>CS203</td><td>28</td></tr>
+</tbody></table></div></div></div>
+<div class="col-lg-5"><div class="card h-100"><div class="card-header py-3"><h2 class="h5 section-title mb-0">Management</h2></div>
+<div class="card-body d-grid gap-2"><a href="submissions.html" class="btn btn-outline-main">View Submissions</a>
+<a href="manage-grades.html" class="btn btn-outline-main">Open Gradebook</a>
+<a href="manage-attendance.html" class="btn btn-outline-main">Class Attendance</a></div></div></div>
+</div>
+</section>
+    </main>
+    <footer class="site-footer text-white py-4 mt-5">
+      <div class="container d-flex flex-column flex-sm-row justify-content-between gap-2">
+        <span>TA Hub &copy; 2026</span>
+        <span>University Academic Management — Frontend Demo</span>
+      </div>
+    </footer>
+    </body>
+    </html>

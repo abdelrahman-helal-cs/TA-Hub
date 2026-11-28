@@ -1,0 +1,73 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="description" content="Student Submissions at TA Hub">
+      <title>Student Submissions | TA Hub</title>
+      <link rel="stylesheet" href="assets/bootstrap.min.css">
+      <link rel="stylesheet" href="style.css">
+    </head>
+    <body class="d-flex flex-column min-vh-100">
+    <nav class="navbar navbar-dark site-header">
+  <div class="container d-flex flex-wrap align-items-center gap-2">
+    <a class="navbar-brand" href="index.html">TA Hub</a>
+    <div class="site-nav ms-auto">
+      <ul class="navbar-nav flex-row flex-wrap align-items-center gap-2">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><details class="nav-details">
+          <summary class="nav-link dropdown-toggle">Dashboards</summary>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="dashboard.html">Student</a></li>
+            <li><a class="dropdown-item" href="ta-dashboard.html">Teaching Assistant</a></li>
+            <li><a class="dropdown-item" href="doctor-dashboard.html">Doctor</a></li>
+          </ul>
+        </details></li>
+        <li class="nav-item"><details class="nav-details">
+          <summary class="nav-link dropdown-toggle">Academics</summary>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="assignments.html">Assignments</a></li>
+            <li><a class="dropdown-item" href="quizzes.html">Quizzes</a></li>
+            <li><a class="dropdown-item" href="schedule.html">Section Schedule</a></li>
+            <li><a class="dropdown-item" href="attendance.html">Attendance</a></li>
+            <li><a class="dropdown-item" href="grades.html">Grades</a></li>
+            <li><a class="dropdown-item" href="profile.html">Student Profile</a></li>
+          </ul>
+        </details></li>
+        <li class="nav-item"><details class="nav-details">
+          <summary class="nav-link dropdown-toggle">Management</summary>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="submissions.html">Submissions</a></li>
+            <li><a class="dropdown-item" href="manage-attendance.html">Class Attendance</a></li>
+            <li><a class="dropdown-item" href="manage-grades.html">Gradebook</a></li>
+          </ul>
+        </details></li>
+        <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
+        <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+    <main class="flex-grow-1">
+    <section class="container py-5">
+<div class="mb-4"><h1 class="page-title h2 mb-2">Student Submissions</h1><p class="text-secondary mb-0">Example submission list for teaching assistants and doctors.</p></div>
+<div class="card"><div class="table-responsive"><table class="table table-hover align-middle mb-0">
+<thead><tr><th scope="col">Student</th><th scope="col">Assignment</th><th scope="col">Submitted on</th><th scope="col">Status</th><th scope="col">Link</th></tr></thead>
+<tbody>
+<tr><td>Omar Ali</td><td>ER Diagram</td><td>Nov 19, 2026</td><td><span class="badge text-bg-light border">Pending review</span></td><td><span class="text-secondary">Demo link</span></td></tr>
+<tr><td>Salma Adel</td><td>ER Diagram</td><td>Nov 18, 2026</td><td><span class="badge text-bg-light border">Pending review</span></td><td><span class="text-secondary">Demo link</span></td></tr>
+<tr><td>Ahmed Nabil</td><td>IP Addressing Worksheet</td><td>Nov 16, 2026</td><td><span class="badge text-bg-light border">Reviewed</span></td><td><span class="text-secondary">Demo link</span></td></tr>
+<tr><td>Mariam Samir</td><td>Responsive Profile Page</td><td>Nov 19, 2026</td><td><span class="badge text-bg-light border">Pending review</span></td><td><span class="text-secondary">Demo link</span></td></tr>
+</tbody></table></div></div>
+<div class="note-box p-3 mt-4">Submissions cannot be opened or graded here because there is no database or upload service connected yet.</div>
+
+</section>
+    </main>
+    <footer class="site-footer text-white py-4 mt-5">
+      <div class="container d-flex flex-column flex-sm-row justify-content-between gap-2">
+        <span>TA Hub &copy; 2026</span>
+        <span>University Academic Management — Frontend Demo</span>
+      </div>
+    </footer>
+    </body>
+    </html>

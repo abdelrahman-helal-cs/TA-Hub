@@ -1,0 +1,89 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="description" content="Student Dashboard at TA Hub">
+      <title>Student Dashboard | TA Hub</title>
+      <link rel="stylesheet" href="assets/bootstrap.min.css">
+      <link rel="stylesheet" href="style.css">
+    </head>
+    <body class="d-flex flex-column min-vh-100">
+    <nav class="navbar navbar-dark site-header">
+  <div class="container d-flex flex-wrap align-items-center gap-2">
+    <a class="navbar-brand" href="index.html">TA Hub</a>
+    <div class="site-nav ms-auto">
+      <ul class="navbar-nav flex-row flex-wrap align-items-center gap-2">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><details class="nav-details">
+          <summary class="nav-link dropdown-toggle">Dashboards</summary>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="dashboard.html">Student</a></li>
+            <li><a class="dropdown-item" href="ta-dashboard.html">Teaching Assistant</a></li>
+            <li><a class="dropdown-item" href="doctor-dashboard.html">Doctor</a></li>
+          </ul>
+        </details></li>
+        <li class="nav-item"><details class="nav-details">
+          <summary class="nav-link dropdown-toggle">Academics</summary>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="assignments.html">Assignments</a></li>
+            <li><a class="dropdown-item" href="quizzes.html">Quizzes</a></li>
+            <li><a class="dropdown-item" href="schedule.html">Section Schedule</a></li>
+            <li><a class="dropdown-item" href="attendance.html">Attendance</a></li>
+            <li><a class="dropdown-item" href="grades.html">Grades</a></li>
+            <li><a class="dropdown-item" href="profile.html">Student Profile</a></li>
+          </ul>
+        </details></li>
+        <li class="nav-item"><details class="nav-details">
+          <summary class="nav-link dropdown-toggle">Management</summary>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="submissions.html">Submissions</a></li>
+            <li><a class="dropdown-item" href="manage-attendance.html">Class Attendance</a></li>
+            <li><a class="dropdown-item" href="manage-grades.html">Gradebook</a></li>
+          </ul>
+        </details></li>
+        <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
+        <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+    <main class="flex-grow-1">
+    <section class="container py-5">
+<div class="mb-4"><h1 class="page-title h2 mb-2">Student Dashboard</h1><p class="text-secondary mb-0">Welcome back, Omar Ali. Here is an overview of your semester.</p></div><div class="row g-3 mb-4"><div class="col-md-4"><div class="card h-100"><div class="card-body">
+      <p class="text-secondary mb-2">Pending assignments</p><p class="h2 page-title mb-1">1</p>
+      <small class="text-secondary">Due December 4</small>
+      </div></div></div><div class="col-md-4"><div class="card h-100"><div class="card-body">
+      <p class="text-secondary mb-2">Upcoming quizzes</p><p class="h2 page-title mb-1">2</p>
+      <small class="text-secondary">Next quiz November 26</small>
+      </div></div></div><div class="col-md-4"><div class="card h-100"><div class="card-body">
+      <p class="text-secondary mb-2">Attendance rate</p><p class="h2 page-title mb-1">89%</p>
+      <small class="text-secondary">31 of 35 sessions</small>
+      </div></div></div></div><div class="row g-4">
+  <div class="col-lg-7"><div class="card h-100"><div class="card-header py-3"><h2 class="h5 mb-0 section-title">What is coming up?</h2></div>
+    <div class="list-group list-group-flush">
+      <a class="list-group-item list-group-item-action p-3" href="quizzes.html"><strong>HTML &amp; CSS Basics Quiz</strong><br><small class="text-secondary">Web Development · November 26</small></a>
+      <a class="list-group-item list-group-item-action p-3" href="assignments.html"><strong>Responsive Profile Page</strong><br><small class="text-secondary">Web Development · December 4</small></a>
+      <a class="list-group-item list-group-item-action p-3" href="schedule.html"><strong>Next section: Database Systems</strong><br><small class="text-secondary">Monday · Room C-102</small></a>
+    </div>
+  </div></div>
+  <div class="col-lg-5"><div class="card h-100"><div class="card-header py-3"><h2 class="h5 mb-0 section-title">Quick links</h2></div>
+    <div class="card-body d-grid gap-2">
+      <a class="btn btn-outline-main" href="assignments.html">My Assignments</a>
+      <a class="btn btn-outline-main" href="schedule.html">My Schedule</a>
+      <a class="btn btn-outline-main" href="grades.html">My Grades</a>
+      <a class="btn btn-outline-main" href="profile.html">My Profile</a>
+    </div>
+  </div></div>
+</div>
+
+</section>
+    </main>
+    <footer class="site-footer text-white py-4 mt-5">
+      <div class="container d-flex flex-column flex-sm-row justify-content-between gap-2">
+        <span>TA Hub &copy; 2026</span>
+        <span>University Academic Management — Frontend Demo</span>
+      </div>
+    </footer>
+    </body>
+    </html>
