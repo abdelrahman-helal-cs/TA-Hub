@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # TA Hub — Complete Frontend Demo
 
 A simple university student/TA/doctor management website built using **HTML5, CSS3, Bootstrap 5.3.6** only. No Java, JavaScript, JSON, SQL, backend, or database.
@@ -62,3 +63,7 @@ Bootstrap v5.3.6, Copyright 2011–2025 The Bootstrap Authors, licensed under th
 ## Original design preserved
 
 The original footer (TA Hub © 2026) is kept. Navigation and FAQ still open with native HTML, without extra scripts. The website is a static frontend demo; it does not store information.
+=======
+# TA-Hub
+A responsive university TA Hub frontend built with HTML, CSS, and Bootstrap 5.3.6. Includes student, teaching assistant, and doctor dashboard interfaces.
+>>>>>>> ff60af2586c7ffc63e9f91f5e3a21b8ce9be160b
